@@ -1,12 +1,12 @@
 # FastAPI and related dependencies
-fastapi==0.162.0
-uvicorn[standard]==0.54.0
-python-multipart==0.0.33
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
 
 # Database dependencies
-sqlalchemy==2.1.8
+sqlalchemy==2.1.9
 alembic==1.20.1
-psycopg[binary]==3.3.8
+psycopg[binary]==3.3.9
 
 # Authentication and security
 PyJWT==2.15.1
@@ -17,13 +17,13 @@ slowapi==0.1.10
 mcp==2.3.0
 
 # Validation and serialization
-pydantic[email]==2.14.3
-pydantic-settings==2.16.2
-email-validator==2.3.0
+pydantic[email]==2.14.4
+pydantic-settings==2.16.3
+email-validator==2.4.0
 
 # Utilities
 python-dotenv==1.2.4
-nh3==0.3.7
+nh3==0.3.8
 pillow==13.0.0
-resend==2.52.0
-httpx==0.28.1
+resend==2.56.2
+httpx==0.29.0
