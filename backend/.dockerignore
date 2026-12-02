@@ -22,6 +22,8 @@ wheels/
 
 # Virtual environments
 venv/
+.venv/
+.cooking-v2-env/
 env/
 ENV/
 
@@ -53,3 +55,11 @@ Dockerfile
 # Environment variables
 .env
 .env.local
+
+# Tests and tooling artifacts (dev mounts ./backend as a volume)
+tests/
+htmlcov/
+test.db
+.pytest_cache/
+.ruff_cache/
+.coverage

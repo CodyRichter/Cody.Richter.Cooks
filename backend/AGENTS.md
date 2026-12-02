@@ -32,7 +32,7 @@ If you MUST run locally (e.g., for IDE support):
 ```bash
 python3 -m venv venv
 source venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 # Env vars must be loaded from .env manually or via python-dotenv
 ```
 
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 - **Dangling Commas**: Prefer trailing commas in multi-line lists/dicts for cleaner diffs.
 
 ## 5. Security & Best Practices
-- **Dependencies**: Pin versions in `requirements.txt`.
+- **Dependencies**: Pin versions. Runtime packages go in `requirements.txt`; test-only tooling goes in `requirements-dev.txt`, which stays out of the production image.
 - **SQL Injection**: ALWAYS use SQLAlchemy ORM methods or parameterized queries.
 - **Validation**: Rely on Pydantic schemas to validate incoming JSON.
 - **Rich text / HTML**: Any user-authored HTML must pass through `app/utils/html_validator.sanitize_html` (via the schema validators). The frontend renders it as raw HTML, so the allowlist there is the XSS boundary; extend it deliberately.

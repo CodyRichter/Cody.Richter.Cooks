@@ -6,6 +6,8 @@ steps:
     name: 'gcr.io/cloud-builders/docker'
     args:
       - 'build'
+      - '--target'
+      - 'prod'
       - '-t'
       - 'gcr.io/$PROJECT_ID/cooking-backend:${_IMAGE_TAG}'
       - '-f'
