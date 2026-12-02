@@ -26,10 +26,4 @@ python-dotenv==1.2.4
 nh3==0.3.7
 pillow==13.0.0
 resend==2.52.0
-
-# Testing dependencies
-pytest==9.2.0
-pytest-asyncio==1.4.1.post1
 httpx==0.28.1
-pytest-mock==3.17.0
-pytest-cov==7.1.0
